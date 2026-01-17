@@ -1,0 +1,12 @@
+spring:
+    config:
+        activate:
+            on-profile: it
+
+    jpa:
+        hibernate: 
+            ddl-auto: validate
+
+    flyway:
+        enabled: true
+        locations: classpath:db/migration

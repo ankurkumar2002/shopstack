@@ -1,0 +1,31 @@
+spring:
+    application:
+        name: catalog-service
+    datasource:
+        url: jdbc:postgresql://127.0.0.1:5432/catalog_service
+        username: postgres
+        password: postgres
+    jpa:
+        hibernate: 
+            ddl-auto: validate
+        show-sql: true
+    flyway:
+        enabled: true
+
+
+server:
+  port: 8081
+
+management:
+    endpoints:
+        web:
+            exposure:
+                include: health,info
+
+logging:
+    file:
+        name: ./catalog-service.log
+    level: 
+        root: INFO
+        com:
+            shopstack: DEBUG
