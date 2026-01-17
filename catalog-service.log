@@ -1,0 +1,41 @@
+2026-01-16T09:24:55.979Z  INFO 10937 --- [catalog-service] [main] c.s.c.CatalogServiceApplication          : Starting CatalogServiceApplication using Java 21.0.9 with PID 10937 (/workspaces/shopstack/catalog-service/target/classes started by codespace in /workspaces/shopstack)
+2026-01-16T09:24:55.990Z DEBUG 10937 --- [catalog-service] [main] c.s.c.CatalogServiceApplication          : Running with Spring Boot v4.0.1, Spring v7.0.2
+2026-01-16T09:24:55.997Z  INFO 10937 --- [catalog-service] [main] c.s.c.CatalogServiceApplication          : No active profile set, falling back to 1 default profile: "default"
+2026-01-16T09:24:57.968Z  INFO 10937 --- [catalog-service] [main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-01-16T09:24:58.125Z  INFO 10937 --- [catalog-service] [main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 134 ms. Found 1 JPA repository interface.
+2026-01-16T09:24:59.112Z  INFO 10937 --- [catalog-service] [main] o.s.boot.tomcat.TomcatWebServer          : Tomcat initialized with port 8081 (http)
+2026-01-16T09:24:59.127Z  INFO 10937 --- [catalog-service] [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-01-16T09:24:59.127Z  INFO 10937 --- [catalog-service] [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/11.0.15]
+2026-01-16T09:24:59.202Z  INFO 10937 --- [catalog-service] [main] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 3046 ms
+2026-01-16T09:24:59.702Z  INFO 10937 --- [catalog-service] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-01-16T09:25:00.153Z  INFO 10937 --- [catalog-service] [main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection org.postgresql.jdbc.PgConnection@2dd8a273
+2026-01-16T09:25:00.157Z  INFO 10937 --- [catalog-service] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-01-16T09:25:00.210Z  INFO 10937 --- [catalog-service] [main] org.flywaydb.core.FlywayExecutor         : Database: jdbc:postgresql://127.0.0.1:5432/catalog_service (PostgreSQL 16.11)
+2026-01-16T09:25:00.538Z  INFO 10937 --- [catalog-service] [main] o.f.core.internal.command.DbValidate     : Successfully validated 5 migrations (execution time 00:00.107s)
+2026-01-16T09:25:00.573Z  INFO 10937 --- [catalog-service] [main] o.f.core.internal.command.DbMigrate      : Current version of schema "public": 5
+2026-01-16T09:25:00.577Z  INFO 10937 --- [catalog-service] [main] o.f.core.internal.command.DbMigrate      : Schema "public" is up to date. No migration necessary.
+2026-01-16T09:25:00.683Z  INFO 10937 --- [catalog-service] [main] org.hibernate.orm.jpa                    : HHH008540: Processing PersistenceUnitInfo [name: default]
+2026-01-16T09:25:00.766Z  INFO 10937 --- [catalog-service] [main] org.hibernate.orm.core                   : HHH000001: Hibernate ORM core version 7.2.0.Final
+2026-01-16T09:25:01.634Z  INFO 10937 --- [catalog-service] [main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-01-16T09:25:01.729Z  INFO 10937 --- [catalog-service] [main] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [jdbc:postgresql://127.0.0.1:5432/catalog_service]
+	Database driver: PostgreSQL JDBC Driver
+	Database dialect: PostgreSQLDialect
+	Database version: 16.11
+	Default catalog/schema: catalog_service/public
+	Autocommit mode: undefined/unknown
+	Isolation level: READ_COMMITTED [default READ_COMMITTED]
+	JDBC fetch size: none
+	Pool: DataSourceConnectionProvider
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-01-16T09:25:02.806Z  INFO 10937 --- [catalog-service] [main] org.hibernate.orm.core                   : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-01-16T09:25:03.109Z  INFO 10937 --- [catalog-service] [main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-01-16T09:25:03.254Z  INFO 10937 --- [catalog-service] [main] o.s.d.j.r.query.QueryEnhancerFactories   : Hibernate is in classpath; If applicable, HQL parser will be used.
+2026-01-16T09:25:03.761Z  WARN 10937 --- [catalog-service] [main] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-01-16T09:25:04.559Z  INFO 10937 --- [catalog-service] [main] o.s.b.a.e.web.EndpointLinksResolver      : Exposing 2 endpoints beneath base path '/actuator'
+2026-01-16T09:25:04.736Z  INFO 10937 --- [catalog-service] [main] o.s.boot.tomcat.TomcatWebServer          : Tomcat started on port 8081 (http) with context path '/'
+2026-01-16T09:25:04.759Z  INFO 10937 --- [catalog-service] [main] c.s.c.CatalogServiceApplication          : Started CatalogServiceApplication in 9.549 seconds (process running for 10.5)
+2026-01-16T09:25:04.987Z  INFO 10937 --- [catalog-service] [RMI TCP Connection(2)-127.0.0.1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-01-16T09:25:04.988Z  INFO 10937 --- [catalog-service] [RMI TCP Connection(2)-127.0.0.1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-01-16T09:25:04.990Z  INFO 10937 --- [catalog-service] [RMI TCP Connection(2)-127.0.0.1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 1 ms

@@ -1,0 +1,114 @@
+2026-01-13T10:48:57.826Z  INFO 6386 --- [catalog-service] [main] c.s.c.c.ProductControllerUnitTest        : Starting ProductControllerUnitTest using Java 25.0.1 with PID 6386 (started by codespace in /workspaces/shopstack/catalog-service)
+2026-01-13T10:48:57.841Z DEBUG 6386 --- [catalog-service] [main] c.s.c.c.ProductControllerUnitTest        : Running with Spring Boot v4.0.1, Spring v7.0.2
+2026-01-13T10:48:57.843Z  INFO 6386 --- [catalog-service] [main] c.s.c.c.ProductControllerUnitTest        : The following 1 profile is active: "test"
+2026-01-13T10:49:03.875Z  INFO 6386 --- [catalog-service] [main] o.s.b.t.m.w.SpringBootMockServletContext : Initializing Spring TestDispatcherServlet ''
+2026-01-13T10:49:03.876Z  INFO 6386 --- [catalog-service] [main] o.s.t.web.servlet.TestDispatcherServlet  : Initializing Servlet ''
+2026-01-13T10:49:03.878Z  INFO 6386 --- [catalog-service] [main] o.s.t.web.servlet.TestDispatcherServlet  : Completed initialization in 2 ms
+2026-01-13T10:49:03.933Z  INFO 6386 --- [catalog-service] [main] c.s.c.c.ProductControllerUnitTest        : Started ProductControllerUnitTest in 7.114 seconds (process running for 9.553)
+2026-01-13T10:49:05.019Z  INFO 6386 --- [catalog-service] [main] t.c.s.AnnotationConfigContextLoaderUtils : Could not detect default configuration classes for test class [com.shopstack.catalog_service.repository.ProductRepositoryH2Test]: ProductRepositoryH2Test does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2026-01-13T10:49:05.115Z  INFO 6386 --- [catalog-service] [main] .b.t.c.SpringBootTestContextBootstrapper : Found @SpringBootConfiguration com.shopstack.catalog_service.CatalogServiceApplication for test class com.shopstack.catalog_service.repository.ProductRepositoryH2Test
+2026-01-13T10:49:05.206Z  INFO 6386 --- [catalog-service] [main] c.s.c.r.ProductRepositoryH2Test          : Starting ProductRepositoryH2Test using Java 25.0.1 with PID 6386 (started by codespace in /workspaces/shopstack/catalog-service)
+2026-01-13T10:49:05.206Z DEBUG 6386 --- [catalog-service] [main] c.s.c.r.ProductRepositoryH2Test          : Running with Spring Boot v4.0.1, Spring v7.0.2
+2026-01-13T10:49:05.206Z  INFO 6386 --- [catalog-service] [main] c.s.c.r.ProductRepositoryH2Test          : The following 1 profile is active: "h2"
+2026-01-13T10:49:05.539Z  INFO 6386 --- [catalog-service] [main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-01-13T10:49:05.598Z  INFO 6386 --- [catalog-service] [main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 48 ms. Found 1 JPA repository interface.
+2026-01-13T10:49:05.700Z  INFO 6386 --- [catalog-service] [main] beddedDataSourceBeanFactoryPostProcessor : Replacing 'dataSource' DataSource bean with embedded version
+2026-01-13T10:49:05.789Z  INFO 6386 --- [catalog-service] [main] o.s.j.d.e.EmbeddedDatabaseFactory        : Starting embedded database: url='jdbc:h2:mem:89b17a0e-9bc6-44e9-aeb6-5a7d96d8edef;DB_CLOSE_DELAY=-1;DB_CLOSE_ON_EXIT=false', username='sa'
+2026-01-13T10:49:06.335Z  INFO 6386 --- [catalog-service] [main] org.hibernate.orm.jpa                    : HHH008540: Processing PersistenceUnitInfo [name: default]
+2026-01-13T10:49:06.739Z  INFO 6386 --- [catalog-service] [main] org.hibernate.orm.core                   : HHH000001: Hibernate ORM core version 7.2.0.Final
+2026-01-13T10:49:07.567Z  INFO 6386 --- [catalog-service] [main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-01-13T10:49:07.764Z  WARN 6386 --- [catalog-service] [main] org.hibernate.orm.deprecation            : HHH90000025: H2Dialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-01-13T10:49:07.827Z  INFO 6386 --- [catalog-service] [main] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [jdbc:h2:mem:89b17a0e-9bc6-44e9-aeb6-5a7d96d8edef]
+	Database driver: H2 JDBC Driver
+	Database dialect: H2Dialect
+	Database version: 2.4.240
+	Default catalog/schema: 89B17A0E-9BC6-44E9-AEB6-5A7D96D8EDEF/PUBLIC
+	Autocommit mode: undefined/unknown
+	Isolation level: READ_COMMITTED [default READ_COMMITTED]
+	JDBC fetch size: 100
+	Pool: DataSourceConnectionProvider
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-01-13T10:49:09.571Z  INFO 6386 --- [catalog-service] [main] org.hibernate.orm.core                   : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-01-13T10:49:09.665Z  INFO 6386 --- [catalog-service] [main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-01-13T10:49:10.059Z  INFO 6386 --- [catalog-service] [main] o.s.d.j.r.query.QueryEnhancerFactories   : Hibernate is in classpath; If applicable, HQL parser will be used.
+2026-01-13T10:49:10.845Z  INFO 6386 --- [catalog-service] [main] c.s.c.r.ProductRepositoryH2Test          : Started ProductRepositoryH2Test in 5.722 seconds (process running for 16.464)
+2026-01-13T10:49:12.385Z  INFO 6386 --- [catalog-service] [main] t.c.s.AnnotationConfigContextLoaderUtils : Could not detect default configuration classes for test class [com.shopstack.catalog_service.CatalogServiceApplicationTests]: CatalogServiceApplicationTests does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2026-01-13T10:49:12.398Z  INFO 6386 --- [catalog-service] [main] .b.t.c.SpringBootTestContextBootstrapper : Found @SpringBootConfiguration com.shopstack.catalog_service.CatalogServiceApplication for test class com.shopstack.catalog_service.CatalogServiceApplicationTests
+2026-01-13T10:49:12.460Z  INFO 6386 --- [catalog-service] [main] c.s.c.CatalogServiceApplicationTests     : Starting CatalogServiceApplicationTests using Java 25.0.1 with PID 6386 (started by codespace in /workspaces/shopstack/catalog-service)
+2026-01-13T10:49:12.461Z DEBUG 6386 --- [catalog-service] [main] c.s.c.CatalogServiceApplicationTests     : Running with Spring Boot v4.0.1, Spring v7.0.2
+2026-01-13T10:49:12.462Z  INFO 6386 --- [catalog-service] [main] c.s.c.CatalogServiceApplicationTests     : No active profile set, falling back to 1 default profile: "default"
+2026-01-13T10:49:13.148Z  INFO 6386 --- [catalog-service] [main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-01-13T10:49:13.160Z  INFO 6386 --- [catalog-service] [main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 8 ms. Found 1 JPA repository interface.
+2026-01-13T10:49:13.667Z  INFO 6386 --- [catalog-service] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-01-13T10:49:15.369Z  INFO 6386 --- [catalog-service] [main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection org.postgresql.jdbc.PgConnection@f9f151b
+2026-01-13T10:49:15.371Z  INFO 6386 --- [catalog-service] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-01-13T10:49:15.419Z  INFO 6386 --- [catalog-service] [main] org.flywaydb.core.FlywayExecutor         : Database: jdbc:postgresql://127.0.0.1:5432/catalog_service (PostgreSQL 16.11)
+2026-01-13T10:49:15.789Z  INFO 6386 --- [catalog-service] [main] o.f.core.internal.command.DbValidate     : Successfully validated 5 migrations (execution time 00:00.080s)
+2026-01-13T10:49:15.818Z  INFO 6386 --- [catalog-service] [main] o.f.core.internal.command.DbMigrate      : Current version of schema "public": 5
+2026-01-13T10:49:15.830Z  INFO 6386 --- [catalog-service] [main] o.f.core.internal.command.DbMigrate      : Schema "public" is up to date. No migration necessary.
+2026-01-13T10:49:15.883Z  INFO 6386 --- [catalog-service] [main] org.hibernate.orm.jpa                    : HHH008540: Processing PersistenceUnitInfo [name: default]
+2026-01-13T10:49:15.922Z  INFO 6386 --- [catalog-service] [main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-01-13T10:49:15.977Z  INFO 6386 --- [catalog-service] [main] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [jdbc:postgresql://127.0.0.1:5432/catalog_service]
+	Database driver: PostgreSQL JDBC Driver
+	Database dialect: PostgreSQLDialect
+	Database version: 16.11
+	Default catalog/schema: catalog_service/public
+	Autocommit mode: undefined/unknown
+	Isolation level: READ_COMMITTED [default READ_COMMITTED]
+	JDBC fetch size: none
+	Pool: DataSourceConnectionProvider
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-01-13T10:49:16.193Z  INFO 6386 --- [catalog-service] [main] org.hibernate.orm.core                   : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-01-13T10:49:16.400Z  INFO 6386 --- [catalog-service] [main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-01-13T10:49:16.709Z  WARN 6386 --- [catalog-service] [main] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-01-13T10:49:17.337Z  INFO 6386 --- [catalog-service] [main] o.s.b.a.e.web.EndpointLinksResolver      : Exposing 2 endpoints beneath base path '/actuator'
+2026-01-13T10:49:17.402Z  INFO 6386 --- [catalog-service] [main] c.s.c.CatalogServiceApplicationTests     : Started CatalogServiceApplicationTests in 4.994 seconds (process running for 23.021)
+2026-01-13T10:49:17.884Z  INFO 6386 --- [catalog-service] [SpringApplicationShutdownHook] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-01-13T10:49:17.902Z  INFO 6386 --- [catalog-service] [SpringApplicationShutdownHook] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-01-13T10:49:17.904Z  INFO 6386 --- [catalog-service] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2026-01-13T10:49:17.925Z  INFO 6386 --- [catalog-service] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
+2026-01-13T10:49:43.785Z  INFO 7338 --- [catalog-service] [main] c.s.c.CatalogServiceApplication          : Starting CatalogServiceApplication using Java 25.0.1 with PID 7338 (/workspaces/shopstack/catalog-service/target/classes started by codespace in /workspaces/shopstack/catalog-service)
+2026-01-13T10:49:43.787Z DEBUG 7338 --- [catalog-service] [main] c.s.c.CatalogServiceApplication          : Running with Spring Boot v4.0.1, Spring v7.0.2
+2026-01-13T10:49:43.788Z  INFO 7338 --- [catalog-service] [main] c.s.c.CatalogServiceApplication          : No active profile set, falling back to 1 default profile: "default"
+2026-01-13T10:49:44.963Z  INFO 7338 --- [catalog-service] [main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-01-13T10:49:45.020Z  INFO 7338 --- [catalog-service] [main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 44 ms. Found 1 JPA repository interface.
+2026-01-13T10:49:45.475Z  INFO 7338 --- [catalog-service] [main] o.s.boot.tomcat.TomcatWebServer          : Tomcat initialized with port 8081 (http)
+2026-01-13T10:49:45.489Z  INFO 7338 --- [catalog-service] [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-01-13T10:49:45.489Z  INFO 7338 --- [catalog-service] [main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/11.0.15]
+2026-01-13T10:49:45.559Z  INFO 7338 --- [catalog-service] [main] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 1700 ms
+2026-01-13T10:49:45.890Z  INFO 7338 --- [catalog-service] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-01-13T10:49:46.264Z  INFO 7338 --- [catalog-service] [main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection org.postgresql.jdbc.PgConnection@7fb44737
+2026-01-13T10:49:46.266Z  INFO 7338 --- [catalog-service] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-01-13T10:49:46.288Z  INFO 7338 --- [catalog-service] [main] org.flywaydb.core.FlywayExecutor         : Database: jdbc:postgresql://127.0.0.1:5432/catalog_service (PostgreSQL 16.11)
+2026-01-13T10:49:46.329Z  INFO 7338 --- [catalog-service] [main] o.f.core.internal.command.DbValidate     : Successfully validated 5 migrations (execution time 00:00.022s)
+2026-01-13T10:49:46.374Z  INFO 7338 --- [catalog-service] [main] o.f.core.internal.command.DbMigrate      : Current version of schema "public": 5
+2026-01-13T10:49:46.377Z  INFO 7338 --- [catalog-service] [main] o.f.core.internal.command.DbMigrate      : Schema "public" is up to date. No migration necessary.
+2026-01-13T10:49:46.463Z  INFO 7338 --- [catalog-service] [main] org.hibernate.orm.jpa                    : HHH008540: Processing PersistenceUnitInfo [name: default]
+2026-01-13T10:49:46.528Z  INFO 7338 --- [catalog-service] [main] org.hibernate.orm.core                   : HHH000001: Hibernate ORM core version 7.2.0.Final
+2026-01-13T10:49:46.911Z  INFO 7338 --- [catalog-service] [main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-01-13T10:49:47.000Z  INFO 7338 --- [catalog-service] [main] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [jdbc:postgresql://127.0.0.1:5432/catalog_service]
+	Database driver: PostgreSQL JDBC Driver
+	Database dialect: PostgreSQLDialect
+	Database version: 16.11
+	Default catalog/schema: catalog_service/public
+	Autocommit mode: undefined/unknown
+	Isolation level: READ_COMMITTED [default READ_COMMITTED]
+	JDBC fetch size: none
+	Pool: DataSourceConnectionProvider
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-01-13T10:49:47.686Z  INFO 7338 --- [catalog-service] [main] org.hibernate.orm.core                   : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-01-13T10:49:47.733Z  INFO 7338 --- [catalog-service] [main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-01-13T10:49:47.823Z  INFO 7338 --- [catalog-service] [main] o.s.d.j.r.query.QueryEnhancerFactories   : Hibernate is in classpath; If applicable, HQL parser will be used.
+2026-01-13T10:49:48.131Z  WARN 7338 --- [catalog-service] [main] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-01-13T10:49:48.580Z  INFO 7338 --- [catalog-service] [main] o.s.b.a.e.web.EndpointLinksResolver      : Exposing 2 endpoints beneath base path '/actuator'
+2026-01-13T10:49:48.666Z  INFO 7338 --- [catalog-service] [main] o.s.boot.tomcat.TomcatWebServer          : Tomcat started on port 8081 (http) with context path '/'
+2026-01-13T10:49:48.676Z  INFO 7338 --- [catalog-service] [main] c.s.c.CatalogServiceApplication          : Started CatalogServiceApplication in 5.358 seconds (process running for 5.838)
+2026-01-13T10:50:42.333Z  INFO 7338 --- [catalog-service] [http-nio-8081-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-01-13T10:50:42.334Z  INFO 7338 --- [catalog-service] [http-nio-8081-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-01-13T10:50:42.335Z  INFO 7338 --- [catalog-service] [http-nio-8081-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 1 ms

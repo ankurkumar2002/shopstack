@@ -1,0 +1,15 @@
+
+spring:
+  datasource: # will be overridden by Zonky Embedded Postgres
+    url: jdbc:postgresql://localhost:5432/order_service_it
+    username: postgres
+    password: postgres
+  jpa:
+    hibernate:
+      ddl-auto: none
+  flyway:
+    enabled: true
+    locations: classpath:db/migration/order
+
+catalog:
+  base-url: http://localhost:8089 # WireMock during IT tests

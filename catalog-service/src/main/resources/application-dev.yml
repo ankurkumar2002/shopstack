@@ -1,0 +1,15 @@
+spring:
+    config:
+        activate:
+            on-profile: dev
+
+    datasource:
+        url: ${DB_URL:jdbc:postgresql://127.0.0.1:5432/catalog_service}
+        username: ${DB_USERNAME:postgres}
+        password: ${DB_PASSWORD:postgres}
+        driver-class-name: org.postgresql.Driver
+
+logging:
+    level:
+        org.hibernate.sql: DEBUG
+        org.hibernate.type.descriptor.sql.BasicBinder: TRACE        
