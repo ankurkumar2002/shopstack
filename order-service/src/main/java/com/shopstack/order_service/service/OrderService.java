@@ -10,8 +10,10 @@ import org.springframework.stereotype.Service;
 import com.shopstack.order_service.client.CatalogClient;
 import com.shopstack.order_service.entity.Order;
 import com.shopstack.order_service.entity.dto.OrderCreateRequest;
+import com.shopstack.order_service.entity.dto.OrderCreatedEvent;
 import com.shopstack.order_service.entity.dto.OrderResponse;
 import com.shopstack.order_service.entity.enums.OrderStatus;
+import com.shopstack.order_service.kafka.OrderEventProducer;
 import com.shopstack.order_service.mapper.OrderMapper;
 import com.shopstack.order_service.repository.OrderRepository;
 
@@ -26,9 +28,10 @@ public class OrderService {
     private final OrderRepository orderRepository;
     private final CatalogClient catalogClient;
     private final OrderMapper orderMapper;
+    private final OrderEventProducer orderEventProducer;
 
     @CircuitBreaker(name = "catalogCircuit", fallbackMethod = "placeOrderFallback")
-    @Retry(name = "catalogretry")
+    @Retry(name = "catalogRetry")
     public OrderResponse placeOrder(OrderCreateRequest req) {
         var product = catalogClient.getBySku(req.sku());
         BigDecimal unitPrice = product.price();
@@ -44,6 +47,19 @@ public class OrderService {
                 .build();
 
         order = orderRepository.save(order);
+
+        orderEventProducer.publishOrderCreated(
+            new OrderCreatedEvent(
+                order.getId(),
+                order.getSku(),
+                order.getQuantity(),
+                order.getUnitPrice(),
+                order.getTotalPrice(),
+                order.getStatus(),
+                order.getCreatedAt()
+            )
+        );
+
         return orderMapper.toResponse(order);
     }
 
